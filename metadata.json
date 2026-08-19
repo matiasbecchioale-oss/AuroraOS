@@ -1,0 +1,6 @@
+{
+  "name": "AuroraOS Documentation",
+  "description": "Documentación técnica oficial y simulador interactivo para AuroraOS, un sistema operativo independiente x86/i386 con transición a x86_64 long mode, consola VGA, VFS, módulos y shell propia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
